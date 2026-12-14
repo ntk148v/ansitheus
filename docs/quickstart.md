@@ -172,7 +172,7 @@ Commands:
   alertmanager_version: "0.35.1"
   node_exporter_version: "1.13.1"
   cadvisor_version: "0.61.1"
-  grafana_version: "13.3.2"
+  grafana_version: "13.4.0"
   haproxy_version: "lts-alpine"
   ```
 
