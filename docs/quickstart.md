@@ -168,7 +168,7 @@ Commands:
   - Image: You can change the Docker image version by setting `*_version` variables. This is used mostly in upgrade case. The current version is listed here:
 
   ```yaml
-  prometheus_version: "3.16.0"
+  prometheus_version: "3.17.0"
   alertmanager_version: "0.35.1"
   node_exporter_version: "1.13.1"
   cadvisor_version: "0.61.1"
