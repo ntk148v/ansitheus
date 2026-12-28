@@ -171,7 +171,7 @@ Commands:
   prometheus_version: "3.17.0"
   alertmanager_version: "0.35.1"
   node_exporter_version: "1.13.1"
-  cadvisor_version: "0.61.1"
+  cadvisor_version: "0.62.0"
   grafana_version: "13.4.0"
   haproxy_version: "lts-alpine"
   ```
